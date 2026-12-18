@@ -2,7 +2,6 @@
 
 🎓 Computer Science & Engineering Student at MIIT  
 💻 Aspiring Software Engineer | Full-Stack Development  
-🌱 Currently strengthening my skills in React and TypeScript
 
 I'm a Computer Science and Engineering student passionate about building practical software solutions. I enjoy developing web and mobile applications, exploring new technologies, and solving real-world problems through software.
 
