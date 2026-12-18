@@ -19,7 +19,7 @@ My long-term goal is to become an international software engineer.
 - Java
 - Python
 - JavaScript
-- TypeScript (Currently Learning)
+- TypeScript
 - C
 
 **Frontend Development**
